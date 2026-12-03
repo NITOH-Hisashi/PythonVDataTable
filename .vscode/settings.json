@@ -1,0 +1,10 @@
+{
+    "python.terminal.useEnvFile": true,
+    "cSpell.words": [
+        "fastapi",
+        "pydantic",
+        "pymysql",
+        "sqlalchemy",
+        "uvicorn"
+    ]
+}
